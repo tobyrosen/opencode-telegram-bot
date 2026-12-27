@@ -42,6 +42,7 @@ vi.mock("../../../src/bot/messages/telegram-text.js", () => ({
 vi.mock("../../../src/utils/logger.js", () => ({
   logger: {
     info: mocked.loggerInfoMock,
+    debug: vi.fn(),
     error: mocked.loggerErrorMock,
   },
 }));
